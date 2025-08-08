@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who Got the Bigger Slice? 🍕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-element" style="font-size: 3rem;">🍕</div>
+        <div class="floating-element" style="font-size: 2.5rem;">🥧</div>
+        <div class="floating-element" style="font-size: 3.5rem;">🍰</div>
+        <div class="floating-element" style="font-size: 2rem;">🍴</div>
+    </div>
+
+    <div class="container">
+        <div class="hero">
+            <div class="emoji-row">🍕🥧🍰</div>
+            <h1 class="title">Who Got the Bigger Slice?</h1>................................
+            <p class="subtitle">
+                Upload a photo of your food crime scene, and our highly advanced, totally unnecessary AI will settle the ultimate question — <em>who walked away with the larger portion?</em>
+            </p>
+            <p class="subtitle">
+                Perfect for: pizza arguments, cake disputes, sibling snack wars, and awkward dinner parties.
+            </p>
+            <p class="subtitle" style="font-weight: bold; color: #ff6b6b;">
+                Because food inequality is real… and petty.
+            </p>
+        </div>
+
+        <div class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📸</div>
+                <div class="upload-text">Drop your food photo here or click to browse</div>
+                <div class="upload-hint">Supports: JPG, PNG, GIF (Max 10MB)</div>
+            </div>
+            <button class="upload-btn" id="uploadBtn">Let the Portion Police Decide</button>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div class="loading-text">Analyzing food portions with our highly sophisticated algorithms...</div>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <div class="verdict" id="verdict">Verdict: Left Plate wins by 23% more greed</div>
+            <div class="comparison-display" id="comparisonDisplay">
+                <div class="plate">
+                    <img id="leftPlateImg" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZGRkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzk5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkxlZnQgUGxhdGU8L3RleHQ+PC9zdmc+" alt="Left Plate">
+                    <div class="plate-label">Left Plate</div>
+                    <div class="plate-size" id="leftPlateSize">123% of average</div>
+                </div>
+                <div class="plate">
+                    <img id="rightPlateImg" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZGRkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzk5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPlJpZ2h0IFBsYXRlPC90ZXh0Pjwvc3ZnPg==" alt="Right Plate">
+                    <div class="plate-label">Right Plate</div>
+                    <div class="plate-size" id="rightPlateSize">100% of average</div>
+                </div>
+            </div>
+            
+            <div class="analysis-details" id="analysisDetails">
+                <div class="analysis-title">📊 Detailed Analysis</div>
+                <div class="analysis-stats" id="analysisStats">
+                    <div class="stat-item">
+                        <div class="stat-value" id="totalArea">1,234 px²</div>
+                        <div class="stat-label">Total Food Area</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="leftArea">678 px²</div>
+                        <div class="stat-label">Left Portion</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="rightArea">556 px²</div>
+                        <div class="stat-label">Right Portion</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="difference">18%</div>
+                        <div class="stat-label">Size Difference</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fun-fact" id="funFact">
+                Fun fact: The average person underestimates their portion size by 23% when they're hungry!
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🍕 Justice served, one slice at a time 🍕</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
